@@ -7,15 +7,11 @@ body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; bac
 ::selection { background: #ffbe2e; color: #17303f; }
 :focus-visible { outline: 4px solid #ffbe2e; outline-offset: 3px; border-radius: 12px; }
 header { position: relative; background: linear-gradient(#8fd6f3, #cdeff7); padding: 18px 20px clamp(60px, 8vw, 96px); }
-.ust { max-width: 780px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.ust { position: relative; z-index: 3; max-width: 780px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .logo { display: flex; border-radius: 12px; }
 .logo img { width: 40px; height: 40px; margin: 0 -1px; }
 .logo img:nth-child(odd) { rotate: -3deg; } .logo img:nth-child(even) { rotate: 3deg; translate: 0 2px; }
-nav { display: flex; gap: 2px; padding: 4px; border-radius: 99px; background: #fff; box-shadow: 0 6px 16px #0b213826; }
-nav a { display: grid; place-items: center; min-width: 48px; height: 44px; padding: 0 10px; border-radius: 99px; color: inherit; font-weight: 800; text-decoration: none; }
-nav a:hover { background: #e4f3f8; }
-nav a[aria-current] { background: #17303f; color: #fff; }
-header svg { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(30px, 5vw, 64px); fill: #fff7df; }
+header > svg { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(30px, 5vw, 64px); fill: #fff7df; }
 main { flex: 1; background: #fff7df; padding: 8px 20px 72px; }
 section { scroll-margin-top: 400px; max-width: 780px; margin: 0 auto 56px; overflow-wrap: anywhere; }
 h1, h2, summary { font-family: "Baloo 2", Nunito, sans-serif; line-height: 1.15; text-wrap: balance; }
@@ -39,5 +35,5 @@ footer p { margin: 0; } footer a { display: inline-flex; align-items: center; mi
 .yok { text-align: center; padding-top: 10px; } .yok p { margin: 0 auto 24px; } .yok img { width: 210px; height: auto; margin: 0 auto 14px; display: block; }
 .dugme { display: inline-flex; align-items: center; min-height: 54px; padding: 4px 28px; border-radius: 18px; background: #17303f; color: #fff; font: 700 1.2rem/1.1 "Baloo 2", Nunito, sans-serif; text-decoration: none; }
 .dugme:hover { background: #24485c; }
-@media (max-width: 560px) { .logo img { width: 32px; height: 32px; } .yaz { flex-direction: column; align-items: flex-start; } nav { margin-left: auto; } }
+@media (max-width: 560px) { .logo img { width: 32px; height: 32px; } .yaz { flex-direction: column; align-items: flex-start; } .diller { margin-left: auto; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

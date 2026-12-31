@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,12 +15,25 @@
 <svg viewBox="0 0 1440 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 64V34C260 4 520 2 760 20s470 30 680-4v48z"/></svg>
 </header>
 <main>
-<section class="yok"><img src="/resim/magnetto_uyuyan.webp" alt="" width="714" height="748"><h1>Bu sayfa yok</h1><p>This page doesn’t exist. Diese Seite gibt es nicht.</p><a class="dugme" href="/">Magnetto</a></section>
+<section class="yok"><img src="/resim/magnetto_uyuyan.webp" alt="" width="714" height="748"><h1>This page doesn’t exist</h1><p>Magnetto is taking a nap here.</p><a class="dugme" href="/">Magnetto</a></section>
 </main>
 <footer>
 <p>© 2026 Magnetto</p>
 
 </footer>
+<script>
+const yok = {
+  tr: ['Bu sayfa yok', 'Magnetto burada uyuyor.'], de: ['Diese Seite gibt es nicht', 'Magnetto hält hier ein Nickerchen.'],
+  es: ['Esta página no existe', 'Magnetto está echando una siesta aquí.'], fr: ['Cette page n’existe pas', 'Magnetto fait la sieste ici.'],
+  it: ['Questa pagina non esiste', 'Magnetto sta facendo un pisolino qui.'], pt: ['Esta página não existe', 'Magnetto está tirando um cochilo aqui.'],
+};
+const dil = navigator.languages.map((l) => l.slice(0, 2)).find((l) => l === 'en' || yok[l]);
+if (yok[dil]) {
+  document.documentElement.lang = dil;
+  document.querySelector('h1').textContent = yok[dil][0];
+  document.querySelector('.yok p').textContent = yok[dil][1];
+}
+</script>
 
 </body>
 </html>

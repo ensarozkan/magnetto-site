@@ -1,0 +1,16 @@
+/* Dil listesi: ana sayfa ve öbür sayfalar ortak kullanır */
+.diller { position: relative; font: 800 1rem/1 Nunito, system-ui, sans-serif; color: #17303f; }
+details.diller, details.diller:last-of-type { border: 0; }
+.diller summary { display: flex; font: inherit; align-items: center; gap: 8px; height: 52px; padding: 0 16px 0 14px; border-radius: 99px; background: #fff; box-shadow: 0 6px 16px #0b213826; cursor: pointer; list-style: none; user-select: none; -webkit-user-select: none; }
+.diller summary::-webkit-details-marker { display: none; }
+.diller summary::after { content: none; }
+.diller summary:hover { background: #e4f3f8; color: inherit; }
+.diller svg { position: static; width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.diller .ok { width: 16px; height: 16px; stroke-width: 3; transition: rotate .25s; }
+.diller[open] .ok { rotate: 180deg; }
+.liste { position: absolute; z-index: 9; top: calc(100% + 8px); right: 0; display: grid; gap: 2px; min-width: 188px; padding: 8px; border-radius: 24px; background: #fff; box-shadow: 0 14px 34px #0b21384d; }
+.liste a { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; padding: 0 16px; border-radius: 16px; color: inherit; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.liste a:hover { background: #e4f3f8; }
+.liste a[aria-current] { background: #17303f; color: #fff; }
+.liste a[aria-current]::after { content: ""; width: 7px; height: 12px; margin-top: -4px; border: solid #ffbe2e; border-width: 0 3px 3px 0; border-radius: 1px; rotate: 45deg; }
+@media (max-height: 520px) { .liste { grid-template-columns: 1fr 1fr; } }

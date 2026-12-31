@@ -8,12 +8,12 @@
 <meta name="theme-color" content="#8fd6f3">
 <link rel="icon" href="resim/simge_kucuk.png"><link rel="apple-touch-icon" href="resim/simge.png">
 <link rel="canonical" href="https://magnettoapp.com/">
-<link rel="alternate" hreflang="tr" href="https://magnettoapp.com/?dil=tr"><link rel="alternate" hreflang="en" href="https://magnettoapp.com/?dil=en"><link rel="alternate" hreflang="de" href="https://magnettoapp.com/?dil=de"><link rel="alternate" hreflang="x-default" href="https://magnettoapp.com/">
+<link rel="alternate" hreflang="tr" href="https://magnettoapp.com/?dil=tr"><link rel="alternate" hreflang="en" href="https://magnettoapp.com/?dil=en"><link rel="alternate" hreflang="de" href="https://magnettoapp.com/?dil=de"><link rel="alternate" hreflang="es" href="https://magnettoapp.com/?dil=es"><link rel="alternate" hreflang="fr" href="https://magnettoapp.com/?dil=fr"><link rel="alternate" hreflang="it" href="https://magnettoapp.com/?dil=it"><link rel="alternate" hreflang="pt-BR" href="https://magnettoapp.com/?dil=pt"><link rel="alternate" hreflang="x-default" href="https://magnettoapp.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://magnettoapp.com/"><meta property="og:site_name" content="Magnetto">
 <meta property="og:title" content="Magnetto"><meta property="og:description" content="Yolu kur, küçük mıknatısı evine ulaştır.">
 <meta property="og:image" content="https://magnettoapp.com/resim/paylasim.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="yazi/baloo2.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="menu.css">
 </head>
 <body>
 <header class="gunduz">
@@ -22,9 +22,7 @@
   <img class="bulut b2" src="resim/bulut.webp" alt="" width="400" height="200">
   <div class="ust">
   <button type="button" class="sessiz" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="s-acik" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.4 7.4 0 0 1 0 10.4"/><path class="s-kapali" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
-  <nav class="diller" aria-label="Dil / Language / Sprache">
-    <button type="button" data-dil="tr" lang="tr" aria-label="Türkçe">TR</button><button type="button" data-dil="en" lang="en" aria-label="English">EN</button><button type="button" data-dil="de" lang="de" aria-label="Deutsch">DE</button>
-  </nav>
+  <details class="diller"><summary aria-label="Dil / Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg><span>Türkçe</span><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary><nav class="liste" aria-label="Dil / Language"><a href="?dil=tr" data-dil="tr" lang="tr" hreflang="tr">Türkçe</a><a href="?dil=en" data-dil="en" lang="en" hreflang="en">English</a><a href="?dil=de" data-dil="de" lang="de" hreflang="de">Deutsch</a><a href="?dil=es" data-dil="es" lang="es" hreflang="es">Español</a><a href="?dil=fr" data-dil="fr" lang="fr" hreflang="fr">Français</a><a href="?dil=it" data-dil="it" lang="it" hreflang="it">Italiano</a><a href="?dil=pt" data-dil="pt" lang="pt-BR" hreflang="pt-BR">Português</a></nav></details>
   </div>
   <div class="tanitim">
     <h1 class="ad" aria-label="Magnetto"></h1>
@@ -100,6 +98,7 @@
   <a class="destek" href="destek/index.html" data-y="destek">Destek</a>
   <a href="mailto:support@magnettoapp.com" data-y="iletisim">İletişim</a>
 </footer>
+<script src="menu.js"></script>
 <script type="module" src="site.js"></script>
 </body>
 </html>

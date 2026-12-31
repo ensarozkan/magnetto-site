@@ -1,7 +1,7 @@
 import { basla, hopla, yazilar } from './oyun.js';
 import { cal, hazirla, sesAyarla, sesli } from './ses.js';
 
-// Oyun çıkınca App Store numarası buraya yazılır; "Yakında" yazısı kendiliğinden indirme düğmesine döner.
+// Oyun mağazada yayına girince buraya '6854826220' yazılır; "Yakında" yazısı kendiliğinden indirme düğmesine döner.
 const MAGAZA_NO = '';
 
 const YAZI = {
@@ -47,6 +47,66 @@ const YAZI = {
     kayip: 'Kein Verlieren', kayipYazi: 'Passt ein Teil nicht, kommt es zurück und du versuchst es noch einmal. Auch kein Zeitdruck.', kilit: 'Käufe sind gesperrt', kilitYazi: 'Bezahlung und Einstellungen liegen hinter einer Frage.',
     gizlilik: 'Datenschutz', destek: 'Hilfe', iletisim: 'Kontakt',
   },
+  es: {
+    baslik: 'Magnetto: Bloques magnéticos', yakinda: 'Muy pronto', indir: 'Descárgalo en el App Store', oynat: 'Reproducir', dur: 'Pausar', sesAc: 'Activar sonido', sesKapat: 'Quitar sonido',
+    soz1: '¡Arrastra la pieza azul al hueco y ruedo a casa!', soz2: 'Ahora hay dos piezas. ¿Cuál va en cada hueco?', soz3: 'El hueco es ancho, tengo que saltar. ¿Qué pieza rebota?', soz4: '¡En el juego hay cientos de niveles más!',
+    tekrar: 'Jugar otra vez', p_kare: 'Pieza cuadrada azul', p_rampa: 'Rampa naranja', p_zipla: 'Pieza de muelle morada', slogan: 'Construye el camino y lleva al pequeño imán a casa.',
+    ozet: 'Seis juegos, cientos de niveles y un espacio para crear tu propio camino. Para iPhone, iPad y Android.', izleDugme: 'Ver el juego', izleBaslik: 'Suelta la pieza y completa el camino',
+    izleYazi: 'Cada pieza magnética encaja sola en su sitio. Cuando llenas el hueco, Magnetto rueda a casa y todo el camino se llena de color.', oyunlarBaslik: 'Seis juegos con las mismas piezas', yol: 'De vuelta a casa',
+    yolYazi: 'Usa rampas, puentes, muelles, tubos, rayos y cañones para llegar a la casa.', sira: '¿Qué sigue?', siraYazi: 'Descubre el patrón de los vagones y añade la pieza que falta.', golge: 'Juego de sombras',
+    golgeYazi: 'Mira la sombra y construye la misma forma.', ayna: 'Espejito, espejito', aynaYazi: 'Completa el otro lado del espejo.', sayi: '¿Cuántos?',
+    sayiYazi: 'Cuenta el hueco, combina las piezas de la medida justa y lanza el cohete.', serbest: 'Taller de sueños', serbestYazi: 'Crea tu propio camino y haz que Magnetto lo recorra.', bedavaBaslik: 'Los primeros niveles son gratis',
+    bedavaYazi: 'Los 5 primeros niveles de De vuelta a casa, los 2 primeros de los otros cuatro juegos y las piezas básicas del Taller de sueños son gratis. El resto se abre con una suscripción o con un pago único.',
+    geceBaslik: 'Cuando se acaba el tiempo, Magnetto duerme', geceYazi: 'Tú decides el tiempo de juego diario. Cuando se acaba, Magnetto se duerme y despierta al día siguiente. El nivel en curso nunca se interrumpe.',
+    reklam: 'Sin anuncios', reklamYazi: 'Y sin crear una cuenta. Descarga y juega.', internet: 'Funciona sin internet', internetYazi: 'De viaje, en el avión, donde no haya conexión.', kayip: 'Aquí no se pierde',
+    kayipYazi: 'Si una pieza no encaja, vuelve y lo intentas otra vez. Tampoco hay cronómetro.', kilit: 'Compras protegidas', kilitYazi: 'El pago y los ajustes se abren con una pregunta.', gizlilik: 'Privacidad', destek: 'Ayuda',
+    iletisim: 'Contacto',
+  },
+  fr: {
+    baslik: 'Magnetto : Blocs magnétiques', yakinda: 'Bientôt disponible', indir: 'Télécharger dans l’App Store', oynat: 'Lire', dur: 'Pause', sesAc: 'Activer le son', sesKapat: 'Couper le son',
+    soz1: 'Fais glisser la pièce bleue dans le trou et je roule à la maison !', soz2: 'Deux pièces, maintenant. Laquelle va où ?', soz3: 'Le trou est large, je dois sauter. Quelle pièce rebondit ?',
+    soz4: 'Des centaines d’autres niveaux t’attendent !', tekrar: 'Rejouer', p_kare: 'Pièce carrée bleue', p_rampa: 'Rampe orange', p_zipla: 'Pièce à ressort violette', slogan: 'Construis le chemin et ramène le petit aimant chez lui.',
+    ozet: 'Six jeux, des centaines de niveaux et un espace pour inventer ton propre chemin. Pour iPhone, iPad et Android.', izleDugme: 'Voir le jeu', izleBaslik: 'Pose la pièce, le chemin est complet',
+    izleYazi: 'Chaque pièce magnétique se met en place toute seule. Une fois le trou comblé, Magnetto roule jusqu’à la maison et tout le chemin prend des couleurs.', oyunlarBaslik: 'Six jeux avec les mêmes pièces',
+    yol: 'Retour à la maison', yolYazi: 'Utilise rampes, ponts, ressorts, tubes, rayons et canons pour atteindre la maison.', sira: 'Et après ?', siraYazi: 'Repère la suite logique sur les wagons et ajoute la pièce manquante.',
+    golge: 'Jeu d’ombres', golgeYazi: 'Observe l’ombre et construis la même forme.', ayna: 'Miroir, miroir', aynaYazi: 'Complète l’autre côté du miroir.', sayi: 'Combien ?',
+    sayiYazi: 'Compte l’espace vide, assemble les bonnes longueurs et lance la fusée.', serbest: 'Atelier des rêves', serbestYazi: 'Crée ton propre chemin, puis envoie Magnetto dessus.', bedavaBaslik: 'Les premiers niveaux sont gratuits',
+    bedavaYazi: 'Les 5 premiers niveaux de Retour à la maison, les 2 premiers niveaux des quatre autres jeux et les pièces de base de l’Atelier des rêves sont gratuits. Le reste se débloque avec un abonnement ou un achat unique.',
+    geceBaslik: 'Quand le temps est écoulé, Magnetto dort', geceYazi: 'Le temps de jeu quotidien se règle dans l’espace parents. Une fois écoulé, Magnetto s’endort et se réveille le lendemain. Un niveau en cours n’est jamais interrompu.',
+    reklam: 'Pas de publicité', reklamYazi: 'Pas de compte à créer non plus. Télécharge et joue.', internet: 'Fonctionne sans internet', internetYazi: 'En voiture, en avion, partout sans connexion.', kayip: 'Pas de défaite',
+    kayipYazi: 'Une pièce qui ne va pas revient, et tu réessaies. Pas de chrono non plus.', kilit: 'Achats protégés', kilitYazi: 'Le paiement et les réglages s’ouvrent avec une question.', gizlilik: 'Confidentialité', destek: 'Aide',
+    iletisim: 'Contact',
+  },
+  it: {
+    baslik: 'Magnetto: Blocchi magnetici', yakinda: 'In arrivo', indir: 'Scarica su App Store', oynat: 'Riproduci', dur: 'Pausa', sesAc: 'Attiva audio', sesKapat: 'Disattiva audio',
+    soz1: 'Trascina il pezzo blu nello spazio vuoto e rotolo a casa!', soz2: 'Ora i pezzi sono due. Quale va dove?', soz3: 'Lo spazio è largo, devo saltare. Quale pezzo rimbalza?', soz4: 'Nel gioco ci sono altre centinaia di livelli!',
+    tekrar: 'Gioca ancora', p_kare: 'Pezzo quadrato blu', p_rampa: 'Rampa arancione', p_zipla: 'Pezzo a molla viola', slogan: 'Costruisci la strada e porta a casa il piccolo magnete.',
+    ozet: 'Sei giochi, centinaia di livelli e uno spazio per creare la tua strada. Per iPhone, iPad e Android.', izleDugme: 'Guarda il gioco', izleBaslik: 'Lascia il pezzo, la strada è completa',
+    izleYazi: 'Ogni pezzo magnetico va a posto da solo. Quando lo spazio è pieno, Magnetto rotola fino a casa e tutta la strada si colora.', oyunlarBaslik: 'Sei giochi con gli stessi pezzi', yol: 'Ritorno a casa',
+    yolYazi: 'Usa rampe, ponti, molle, tubi, raggi e cannoni per raggiungere la casa.', sira: 'Cosa viene dopo?', siraYazi: 'Scopri la sequenza sui vagoni e aggiungi il pezzo che manca.', golge: 'Gioco di ombre',
+    golgeYazi: 'Guarda l’ombra e costruisci la stessa forma.', ayna: 'Specchio, specchio', aynaYazi: 'Completa l’altro lato dello specchio.', sayi: 'Quanti?', sayiYazi: 'Conta lo spazio vuoto, unisci le lunghezze giuste e lancia il razzo.',
+    serbest: 'Officina dei sogni', serbestYazi: 'Crea il tuo percorso e fallo fare a Magnetto.', bedavaBaslik: 'I primi livelli sono gratis',
+    bedavaYazi: 'I primi 5 livelli di Ritorno a casa, i primi 2 livelli degli altri quattro giochi e i pezzi base dell’Officina dei sogni sono gratuiti. Il resto si sblocca con un abbonamento o con un acquisto unico.',
+    geceBaslik: 'Quando il tempo finisce, Magnetto dorme', geceYazi: 'Il tempo di gioco al giorno lo decidi tu. Quando finisce, Magnetto si addormenta e si sveglia il giorno dopo. Un livello in corso non viene mai interrotto.',
+    reklam: 'Niente pubblicità', reklamYazi: 'E nessun account da creare. Scarica e gioca.', internet: 'Funziona senza internet', internetYazi: 'In viaggio, in aereo, ovunque non ci sia connessione.', kayip: 'Non si perde mai',
+    kayipYazi: 'Se un pezzo non va bene torna indietro, e riprovi. E non c’è un tempo che scorre.', kilit: 'Acquisti protetti', kilitYazi: 'Pagamento e impostazioni si aprono con una domanda.', gizlilik: 'Privacy', destek: 'Assistenza',
+    iletisim: 'Contatti',
+  },
+  pt: {
+    baslik: 'Magnetto: Blocos magnéticos', yakinda: 'Em breve', indir: 'Baixar na App Store', oynat: 'Reproduzir', dur: 'Pausar', sesAc: 'Ativar som', sesKapat: 'Desativar som',
+    soz1: 'Arraste a peça azul até o espaço vazio e eu rolo para casa!', soz2: 'Agora são duas peças. Qual vai em cada lugar?', soz3: 'O espaço é largo, preciso pular. Qual peça tem mola?', soz4: 'Ainda há centenas de fases no jogo!',
+    tekrar: 'Jogar de novo', p_kare: 'Peça quadrada azul', p_rampa: 'Rampa laranja', p_zipla: 'Peça de mola roxa', slogan: 'Monte o caminho e leve o pequeno ímã para casa.',
+    ozet: 'Seis jogos, centenas de fases e um espaço para criar seu próprio caminho. Para iPhone, iPad e Android.', izleDugme: 'Ver o jogo', izleBaslik: 'Solte a peça, complete o caminho',
+    izleYazi: 'Cada peça magnética se encaixa sozinha. Quando o espaço é preenchido, Magnetto rola para casa e todo o caminho fica colorido.', oyunlarBaslik: 'Seis jogos com as mesmas peças', yol: 'De volta para casa',
+    yolYazi: 'Use rampas, pontes, molas, tubos, raios e canhões para chegar à casa.', sira: 'O que vem depois?', siraYazi: 'Descubra o padrão nos vagões e coloque a peça que falta.', golge: 'Jogo de sombras',
+    golgeYazi: 'Olhe a sombra e monte a mesma forma.', ayna: 'Espelho, espelho', aynaYazi: 'Complete o outro lado do espelho.', sayi: 'Quantos?', sayiYazi: 'Conte o espaço vazio, junte os tamanhos certos e lance o foguete.',
+    serbest: 'Oficina dos sonhos', serbestYazi: 'Crie seu próprio caminho e faça Magnetto passar por ele.', bedavaBaslik: 'As primeiras fases são grátis',
+    bedavaYazi: 'As 5 primeiras fases de De volta para casa, as 2 primeiras fases dos outros quatro jogos e as peças básicas da Oficina dos sonhos são grátis. O resto é liberado com uma assinatura ou com uma compra única.',
+    geceBaslik: 'Quando o tempo acaba, Magnetto dorme', geceYazi: 'Você define o tempo de jogo por dia. Quando ele acaba, Magnetto dorme e acorda no dia seguinte. A fase em andamento nunca é interrompida.', reklam: 'Sem anúncios',
+    reklamYazi: 'E sem criar conta. Baixe e jogue.', internet: 'Funciona sem internet', internetYazi: 'Na estrada, no avião, em qualquer lugar sem conexão.', kayip: 'Aqui não se perde',
+    kayipYazi: 'Se a peça não encaixa, ela volta e você tenta de novo. Também não tem cronômetro.', kilit: 'Compras protegidas', kilitYazi: 'O pagamento e os ajustes são abertos com uma pergunta.', gizlilik: 'Privacidade', destek: 'Ajuda',
+    iletisim: 'Contato',
+  },
 };
 
 const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
@@ -68,11 +128,13 @@ function dugmeler() {
 function dilSec(d) {
   dil = d;
   const y = YAZI[d];
-  document.documentElement.lang = d;
+  const secili = $(`.liste [data-dil=${d}]`);
+  document.documentElement.lang = secili.lang;
+  $('.diller summary span').textContent = secili.textContent;
   document.title = y.baslik;
   $('meta[name=description]').content = `${y.slogan} ${y.ozet}`;
   for (const e of $$('[data-y]')) e.textContent = y[e.dataset.y];
-  for (const b of $$('[data-dil]')) b.setAttribute('aria-pressed', b.dataset.dil === d);
+  for (const a of $$('[data-dil]')) a.toggleAttribute('aria-current', a === secili);
   for (const m of $$('.magaza')) {
     const e = document.createElement(MAGAZA_NO ? 'a' : 'b');
     if (MAGAZA_NO) e.href = `https://apps.apple.com/app/id${MAGAZA_NO}`;
@@ -85,7 +147,8 @@ function dilSec(d) {
   dugmeler();
 }
 for (const b of $$('[data-dil]')) {
-  b.addEventListener('click', () => {
+  b.addEventListener('click', (e) => {
+    e.preventDefault();
     dilSec(b.dataset.dil);
     try { history.replaceState(null, '', `?dil=${dil}${location.hash}`); } catch { /* dosyadan açılınca adres değişmez */ }
   });
