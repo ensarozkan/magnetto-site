@@ -38,7 +38,7 @@ const YAZI = {
     yol: 'Ab nach Hause', yolYazi: 'Mit Rampen, Brücken, Federn, Röhren, Strahlen und Kanonen geht es nach Hause.',
     sira: 'Was kommt dann?', siraYazi: 'Erkenne das Muster auf den Wagen und ergänze das fehlende Teil.',
     golge: 'Schattenspiel', golgeYazi: 'Sieh dir den Schatten an und bau die gleiche Form.',
-    ayna: 'Spieglein, Spieglein', aynaYazi: 'Vervollständige die andere Seite des Spiegels.',
+    ayna: 'Spiegelbild', aynaYazi: 'Vervollständige die andere Seite des Spiegels.',
     sayi: 'Wie viele?', sayiYazi: 'Zähl die Lücke, füge die passenden Längen zusammen und starte die Rakete.',
     serbest: 'Traumwerkstatt', serbestYazi: 'Bau deinen eigenen Weg und schick Magnetto los.',
     bedavaBaslik: 'Die ersten Level sind gratis', bedavaYazi: 'Die ersten 5 Level von „Ab nach Hause“, die ersten 2 Level der anderen vier Spiele und die Grundteile der „Traumwerkstatt“ sind kostenlos. Der Rest öffnet sich mit einem Monats- oder Jahresabo.',
