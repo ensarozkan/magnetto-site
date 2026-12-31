@@ -1,0 +1,43 @@
+/* Destek, gizlilik ve bulunamayan sayfa */
+@font-face { font-family: "Baloo 2"; src: url(yazi/baloo2.woff) format("woff"); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: Nunito; src: url(yazi/nunito.woff) format("woff"); font-weight: 200 1000; font-display: swap; }
+* { box-sizing: border-box; }
+html { scrollbar-color: #2b7de1 #dff3fa; -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; background: #8fd6f3; color: #17303f; font: 500 1.0938rem/1.62 Nunito, system-ui, sans-serif; }
+::selection { background: #ffbe2e; color: #17303f; }
+:focus-visible { outline: 4px solid #ffbe2e; outline-offset: 3px; border-radius: 12px; }
+header { position: relative; background: linear-gradient(#8fd6f3, #cdeff7); padding: 18px 20px clamp(60px, 8vw, 96px); }
+.ust { max-width: 780px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.logo { display: flex; border-radius: 12px; }
+.logo img { width: 40px; height: 40px; margin: 0 -1px; }
+.logo img:nth-child(odd) { rotate: -3deg; } .logo img:nth-child(even) { rotate: 3deg; translate: 0 2px; }
+nav { display: flex; gap: 2px; padding: 4px; border-radius: 99px; background: #fff; box-shadow: 0 6px 16px #0b213826; }
+nav a { display: grid; place-items: center; min-width: 48px; height: 44px; padding: 0 10px; border-radius: 99px; color: inherit; font-weight: 800; text-decoration: none; }
+nav a:hover { background: #e4f3f8; }
+nav a[aria-current] { background: #17303f; color: #fff; }
+header svg { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(30px, 5vw, 64px); fill: #fff7df; }
+main { flex: 1; background: #fff7df; padding: 8px 20px 72px; }
+section { scroll-margin-top: 400px; max-width: 780px; margin: 0 auto 56px; overflow-wrap: anywhere; }
+h1, h2, summary { font-family: "Baloo 2", Nunito, sans-serif; line-height: 1.15; text-wrap: balance; }
+h1 { margin: 0 0 8px; font-size: clamp(2.1rem, 1.5rem + 2.6vw, 3.2rem); font-weight: 800; letter-spacing: -.015em; }
+h2 { margin: 34px 0 4px; font-size: 1.4rem; font-weight: 800; }
+p { margin: 0; max-width: 68ch; text-wrap: pretty; }
+.tarih { color: #47616d; margin-bottom: 18px; }
+a { color: #14539e; font-weight: 700; text-underline-offset: 4px; }
+details { border-top: 2px solid #ecdcae; } details:last-of-type { border-bottom: 2px solid #ecdcae; }
+.sorular { margin-top: 26px; }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 4px; font-size: 1.3rem; font-weight: 700; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: 11px; height: 11px; margin-right: 6px; border: solid #17303f; border-width: 0 3px 3px 0; border-radius: 2px; rotate: 45deg; translate: 0 -3px; transition: rotate .25s, translate .25s; }
+details[open] summary::after { rotate: 225deg; translate: 0 3px; }
+summary:hover { color: #14539e; }
+details p { padding: 0 4px 20px; }
+.yaz { display: flex; align-items: center; gap: 22px; margin-top: 40px; padding: 22px 26px; border-radius: 28px; background: #1f6b3a; color: #fff; }
+.yaz img { width: 92px; height: auto; flex: none; } .yaz h2 { margin: 0 0 2px; } .yaz a { color: #fff; }
+footer { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 34px; padding: 18px 24px 30px; background: #1d4f4a; color: #e3f3ee; }
+footer p { margin: 0; } footer a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; font-weight: 800; }
+.yok { text-align: center; padding-top: 10px; } .yok p { margin: 0 auto 24px; } .yok img { width: 210px; height: auto; margin: 0 auto 14px; display: block; }
+.dugme { display: inline-flex; align-items: center; min-height: 54px; padding: 4px 28px; border-radius: 18px; background: #17303f; color: #fff; font: 700 1.2rem/1.1 "Baloo 2", Nunito, sans-serif; text-decoration: none; }
+.dugme:hover { background: #24485c; }
+@media (max-width: 560px) { .logo img { width: 32px; height: 32px; } .yaz { flex-direction: column; align-items: flex-start; } nav { margin-left: auto; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnetto: Mıknatıslı Bloklar</title>
+<meta name="description" content="Yolu kur, küçük mıknatısı evine ulaştır. 430 bölüm ve özgürce kurabileceğin bir oyun alanı.">
+<meta name="theme-color" content="#8fd6f3">
+<link rel="icon" href="resim/simge_kucuk.png"><link rel="apple-touch-icon" href="resim/simge.png">
+<link rel="canonical" href="https://magnettoapp.com/">
+<link rel="alternate" hreflang="tr" href="https://magnettoapp.com/?dil=tr"><link rel="alternate" hreflang="en" href="https://magnettoapp.com/?dil=en"><link rel="alternate" hreflang="de" href="https://magnettoapp.com/?dil=de"><link rel="alternate" hreflang="x-default" href="https://magnettoapp.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://magnettoapp.com/"><meta property="og:site_name" content="Magnetto">
+<meta property="og:title" content="Magnetto"><meta property="og:description" content="Yolu kur, küçük mıknatısı evine ulaştır.">
+<meta property="og:image" content="https://magnettoapp.com/resim/paylasim.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="yazi/baloo2.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="gunduz">
+  <img class="gunes" src="resim/gunes.webp" alt="" width="320" height="320">
+  <img class="bulut b1" src="resim/bulut.webp" alt="" width="400" height="200">
+  <img class="bulut b2" src="resim/bulut.webp" alt="" width="400" height="200">
+  <div class="ust">
+  <button type="button" class="sessiz" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="s-acik" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.4 7.4 0 0 1 0 10.4"/><path class="s-kapali" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></button>
+  <nav class="diller" aria-label="Dil / Language / Sprache">
+    <button type="button" data-dil="tr" lang="tr" aria-label="Türkçe">TR</button><button type="button" data-dil="en" lang="en" aria-label="English">EN</button><button type="button" data-dil="de" lang="de" aria-label="Deutsch">DE</button>
+  </nav>
+  </div>
+  <div class="tanitim">
+    <h1 class="ad" aria-label="Magnetto"></h1>
+    <p class="slogan" data-y="slogan">Yolu kur, küçük mıknatısı evine ulaştır.</p>
+    <p class="ozet" data-y="ozet">Altı oyun, 430 bölüm ve kendi yolunu kurabileceğin bir oyun alanı. iPhone ve iPad için.</p>
+    <div class="dugmeler"><span class="magaza"></span><a class="ikinci" href="#izle" data-y="izleDugme">Oyunu izle</a></div>
+  </div>
+  <div class="manzara">
+    <div class="zemin"></div>
+    <div class="saha">
+      <div class="kutu"></div>
+      <button type="button" class="magnetto" aria-label="Magnetto"><img class="sakin" src="resim/magnetto_sakin.webp" alt="" width="714" height="748"><img class="sevinen" src="resim/magnetto_sevinen.webp" alt="" width="714" height="748"></button>
+      <div class="top" aria-hidden="true"></div>
+      <p class="soz" role="status"></p>
+      <button type="button" class="tekrar"></button>
+      <img class="el" src="resim/o_el.webp" alt="" width="144" height="162">
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="izle" id="izle">
+  <h2 data-y="izleBaslik">Parçayı bırak, yol tamamlansın</h2>
+  <p class="giris" data-y="izleYazi">Mıknatıslı parça yerine kendiliğinden oturur. Boşluk dolunca Magnetto yuvarlanıp evine gider, bütün yol renklenir.</p>
+  <div class="telefon"><video src="video/magnetto.mp4" poster="resim/video.webp" width="1440" height="664" muted loop playsinline preload="none"></video></div>
+  <div class="kumanda">
+    <button type="button" class="oynat" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="s-oynat" d="M8 5.5v13l10.5-6.5z"/><path class="s-dur" d="M8 6v12M16 6v12"/></svg><span></span></button>
+    <button type="button" class="ses" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="s-acik" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.4 7.4 0 0 1 0 10.4"/><path class="s-kapali" d="M16 9.5l5 5M21 9.5l-5 5"/></svg><span></span></button>
+  </div>
+  <svg class="kenar" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V52C240 6 520 0 760 30s470 44 680-6v66z"/></svg>
+</section>
+
+<section class="oyunlar">
+  <h2 data-y="oyunlarBaslik">Aynı parçalarla altı oyun</h2>
+  <div class="pano">
+    <article class="yol"><img src="resim/oyun_yol.webp" alt="" loading="lazy" width="1912" height="880"><h3 data-y="yol">Eve Dönüş</h3><p data-y="yolYazi">Rampa, köprü, zıplatan, boru, ışın ve topla Magnetto’yu evine ulaştır.</p></article>
+    <article class="sira"><img src="resim/oyun_sira.webp" alt="" loading="lazy" width="1000" height="750"><h3 data-y="sira">Sırada Ne Var?</h3><p data-y="siraYazi">Vagonlardaki düzeni gör, eksik parçayı tamamla.</p></article>
+    <article class="golge"><img src="resim/oyun_golge.webp" alt="" loading="lazy" width="1100" height="825"><h3 data-y="golge">Gölge Oyunu</h3><p data-y="golgeYazi">Gölgeye bak, parçalarla aynı şekli kur.</p></article>
+    <article class="ayna"><img src="resim/oyun_ayna.webp" alt="" loading="lazy" width="1500" height="691"><h3 data-y="ayna">Ayna Ayna</h3><p data-y="aynaYazi">Aynanın öbür yanını tamamla.</p></article>
+    <article class="sayi"><img src="resim/oyun_sayi.webp" alt="" loading="lazy" width="1500" height="1125"><h3 data-y="sayi">Kaç Blok?</h3><p data-y="sayiYazi">Boşluğu say, doğru uzunlukları bir araya getir, roketi uçur.</p></article>
+    <article class="serbest"><img src="resim/oyun_serbest.webp" alt="" loading="lazy" width="1300" height="599"><h3 data-y="serbest">Hayal Atölyesi</h3><p data-y="serbestYazi">Kendi yolunu yap, sonra Magnetto’yu yürüt.</p></article>
+  </div>
+  <div class="bedava">
+    <div><h2 data-y="bedavaBaslik">İlk bölümler bedava</h2>
+    <p data-y="bedavaYazi">Eve Dönüş’ün ilk 5, öbür dört oyunun ilk 2 bölümü ve Hayal Atölyesi’nin temel parçaları ücretsiz. Gerisi aylık ya da yıllık abonelikle açılır.</p></div>
+    <span class="magaza"></span>
+  </div>
+</section>
+
+<section class="gece">
+  <svg class="kenar" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V30c260-40 480-34 720 4s500 46 720-4v60z"/></svg>
+  <img class="ay" src="resim/ay.webp" alt="" loading="lazy" width="320" height="320">
+  <div class="ebeveyn">
+    <h2 data-y="geceBaslik">Süre dolunca Magnetto uyur</h2>
+    <p class="giris" data-y="geceYazi">Günlük oyun süresini sen koyarsın. Süre bitince Magnetto uyur, ertesi gün uyanır. Oynanan bölüm yarıda kesilmez.</p>
+    <dl>
+      <div><dt data-y="reklam">Reklam yok</dt><dd data-y="reklamYazi">Hesap açmak da yok. İndir, oyna.</dd></div>
+      <div><dt data-y="internet">İnternetsiz oynanır</dt><dd data-y="internetYazi">Yolda, uçakta, bağlantı olmayan her yerde.</dd></div>
+      <div><dt data-y="kayip">Kaybetmek yok</dt><dd data-y="kayipYazi">Olmayan parça geri döner, yeniden denersin. Süre baskısı da yok.</dd></div>
+      <div><dt data-y="kilit">Satın alma kilitli</dt><dd data-y="kilitYazi">Ödeme ve ayarlar bir soruyla açılır.</dd></div>
+    </dl>
+  </div>
+  <div class="manzara">
+    <div class="zemin"></div>
+    <div class="uyuyan"><img src="resim/magnetto_uyuyan.webp" alt="" loading="lazy" width="714" height="748"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14L5 19h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14L5 19h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14L5 19h14"/></svg></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 Magnetto</p>
+  <a class="gizlilik" href="gizlilik/index.html" data-y="gizlilik">Gizlilik</a>
+  <a class="destek" href="destek/index.html" data-y="destek">Destek</a>
+  <a href="mailto:support@magnettoapp.com" data-y="iletisim">İletişim</a>
+</footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>
