@@ -5,15 +5,15 @@ import { cal, hazirla, sesAyarla, sesli } from './ses.js';
 const MAGAZA_NO = '';
 
 const YAZI = {
-  tr: { baslik: 'Magnetto: Mıknatıslı Bloklar', yakinda: 'Yakında App Store’da', indir: 'App Store’dan indir', oynat: 'Oynat', dur: 'Durdur', sesAc: 'Sesi aç', sesKapat: 'Sesi kapat',
+  tr: { baslik: 'Magnetto: Mıknatıslı Bloklar', yakinda: 'Çok yakında', indir: 'App Store’dan indir', oynat: 'Oynat', dur: 'Durdur', sesAc: 'Sesi aç', sesKapat: 'Sesi kapat',
     soz1: 'Mavi parçayı boşluğa sürükle, eve gideyim!', soz2: 'Şimdi iki parça var. Hangisi nereye?', soz3: 'Boşluk büyük, atlamam lazım. Hangi parça zıplatır?', soz4: 'Oyunda 430 bölüm daha var!', tekrar: 'Baştan oyna',
     p_kare: 'Mavi kare parça', p_rampa: 'Turuncu rampa', p_zipla: 'Mor zıplatan parça',
   },
   en: {
-    baslik: 'Magnetto: Magnetic Blocks', yakinda: 'Coming soon to the App Store', indir: 'Download on the App Store', oynat: 'Play', dur: 'Pause', sesAc: 'Sound on', sesKapat: 'Sound off',
+    baslik: 'Magnetto: Magnetic Blocks', yakinda: 'Coming soon', indir: 'Download on the App Store', oynat: 'Play', dur: 'Pause', sesAc: 'Sound on', sesKapat: 'Sound off',
     soz1: 'Drag the blue piece into the gap and I’ll roll home!', soz2: 'Two pieces now. Which one goes where?', soz3: 'That gap is wide, I have to jump. Which piece bounces?', soz4: 'The game has 430 more levels!', tekrar: 'Play again',
     p_kare: 'Blue square piece', p_rampa: 'Orange ramp', p_zipla: 'Purple spring piece',
-    slogan: 'Build the way and roll the little magnet home.', ozet: 'Six games, 430 levels and a space to build a path of your own. For iPhone and iPad.', izleDugme: 'Watch the game',
+    slogan: 'Build the way and roll the little magnet home.', ozet: 'Six games, 430 levels and a space to build a path of your own. For iPhone, iPad and Android.', izleDugme: 'Watch the game',
     izleBaslik: 'Drop the piece, complete the path', izleYazi: 'Each magnetic piece clicks into place by itself. Fill the gap and Magnetto rolls home while the whole path turns colourful.',
     oyunlarBaslik: 'Six games, one set of pieces',
     yol: 'Way Home', yolYazi: 'Use ramps, bridges, springs, tubes, beams and cannons to reach the house.',
@@ -29,10 +29,10 @@ const YAZI = {
     gizlilik: 'Privacy', destek: 'Support', iletisim: 'Contact',
   },
   de: {
-    baslik: 'Magnetto: Magnetblock-Puzzle', yakinda: 'Bald im App Store', indir: 'Im App Store laden', oynat: 'Abspielen', dur: 'Pause', sesAc: 'Ton an', sesKapat: 'Ton aus',
+    baslik: 'Magnetto: Magnetblock-Puzzle', yakinda: 'Bald verfügbar', indir: 'Im App Store laden', oynat: 'Abspielen', dur: 'Pause', sesAc: 'Ton an', sesKapat: 'Ton aus',
     soz1: 'Zieh das blaue Teil in die Lücke, dann rolle ich heim!', soz2: 'Jetzt sind es zwei Teile. Welches kommt wohin?', soz3: 'Die Lücke ist breit, ich muss springen. Welches Teil federt?', soz4: 'Im Spiel warten noch 430 Level!', tekrar: 'Noch einmal',
     p_kare: 'Blaues Quadrat', p_rampa: 'Orange Rampe', p_zipla: 'Lila Federteil',
-    slogan: 'Bau den Weg und bring den kleinen Magneten nach Hause.', ozet: 'Sechs Spiele, 430 Level und eine freie Baufläche für eigene Wege. Für iPhone und iPad.', izleDugme: 'Spiel ansehen',
+    slogan: 'Bau den Weg und bring den kleinen Magneten nach Hause.', ozet: 'Sechs Spiele, 430 Level und eine freie Baufläche für eigene Wege. Für iPhone, iPad und Android.', izleDugme: 'Spiel ansehen',
     izleBaslik: 'Teil loslassen, Weg fertig', izleYazi: 'Jedes Magnetteil rastet von selbst ein. Ist die Lücke gefüllt, rollt Magnetto nach Hause und der ganze Weg wird bunt.',
     oyunlarBaslik: 'Sechs Spiele mit denselben Teilen',
     yol: 'Ab nach Hause', yolYazi: 'Mit Rampen, Brücken, Federn, Röhren, Strahlen und Kanonen geht es nach Hause.',

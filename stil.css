@@ -168,6 +168,21 @@ footer a:hover { text-decoration-color: var(--sari); }
   dl { grid-template-columns: 1fr; gap: 24px; } .ay { top: 10px; right: 6vw; } .gece::before { opacity: .55; } .ebeveyn h2 { max-width: 8em; }
   .gece .manzara { --iy: 92vw; } .uyuyan { width: 44vw; margin-left: -22vw; bottom: calc(var(--iy) * .1); }
 }
+/* Açılış ekranı pencereye sığsın: geniş ekranda slogan tek satır, alçak pencerede yazılar boya göre küçülür */
+@media (min-width: 1001px) { .slogan { max-width: none; } }
+@media (min-width: 1001px) and (max-height: 900px) {
+  .ust { position: absolute; right: 0; top: 0; }
+  .tanitim { padding-top: clamp(30px, 7svh, 64px); }
+  .ad { --s: min(7.6vw, 13.2svh, 112px); }
+  .slogan { font-size: min(1.05rem + 1.9vw, 5.6svh, 2.75rem); margin-top: clamp(10px, 2.2svh, 20px); }
+  .ozet { max-width: none; margin-top: 6px; } .dugmeler { margin-top: clamp(12px, 2.4svh, 20px); }
+}
+@media (min-width: 1001px) and (max-width: 1240px) and (max-height: 900px) { .tanitim { padding-top: 80px; } .ad { --s: min(7.6vw, 11.6svh); } }
+@media (max-width: 640px) and (max-height: 640px) {
+  .ust { margin-top: 10px; } .tanitim { padding: 5px 14px 0; } .ad { --s: 10.4vw; }
+  .slogan { font-size: 1.32rem; margin-top: 7px; } .ozet { font-size: .98rem; line-height: 1.36; margin-top: 5px; }
+  .dugmeler { margin-top: 9px; } .dugmeler a, .magaza > * { min-height: 44px; font-size: 1rem; padding: 3px 14px; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
