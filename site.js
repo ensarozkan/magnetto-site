@@ -5,7 +5,7 @@ import { cal, hazirla, sesAyarla, sesli } from './ses.js';
 const MAGAZA_NO = '';
 
 const YAZI = {
-  tr: { baslik: 'Magnetto: Mıknatıslı Bloklar', yakinda: 'Çok yakında', indir: 'App Store’dan indir', oynat: 'Oynat', dur: 'Durdur', sesAc: 'Sesi aç', sesKapat: 'Sesi kapat',
+  tr: { baslik: 'Magnetto: Manyetik Blok Oyunu', yakinda: 'Çok yakında', indir: 'App Store’dan indir', oynat: 'Oynat', dur: 'Durdur', sesAc: 'Sesi aç', sesKapat: 'Sesi kapat',
     soz1: 'Mavi parçayı boşluğa sürükle, eve gideyim!', soz2: 'Şimdi iki parça var. Hangisi nereye?', soz3: 'Boşluk büyük, atlamam lazım. Hangi parça zıplatır?', soz4: 'Oyunda yüzlerce bölüm daha var!', tekrar: 'Baştan oyna',
     p_kare: 'Mavi kare parça', p_rampa: 'Turuncu rampa', p_zipla: 'Mor zıplatan parça',
   },
@@ -29,7 +29,7 @@ const YAZI = {
     gizlilik: 'Privacy', destek: 'Support', iletisim: 'Contact',
   },
   de: {
-    baslik: 'Magnetto: Magnetblock-Puzzle', yakinda: 'Bald verfügbar', indir: 'Im App Store laden', oynat: 'Abspielen', dur: 'Pause', sesAc: 'Ton an', sesKapat: 'Ton aus',
+    baslik: 'Magnetto: Magnetbausteine', yakinda: 'Bald verfügbar', indir: 'Im App Store laden', oynat: 'Abspielen', dur: 'Pause', sesAc: 'Ton an', sesKapat: 'Ton aus',
     soz1: 'Zieh das blaue Teil in die Lücke, dann rolle ich heim!', soz2: 'Jetzt sind es zwei Teile. Welches kommt wohin?', soz3: 'Die Lücke ist breit, ich muss springen. Welches Teil federt?', soz4: 'Im Spiel warten noch Hunderte Level!', tekrar: 'Noch einmal',
     p_kare: 'Blaues Quadrat', p_rampa: 'Orange Rampe', p_zipla: 'Lila Federteil',
     slogan: 'Bau den Weg und bring den kleinen Magneten nach Hause.', ozet: 'Sechs Spiele, Hunderte Level und eine freie Baufläche für eigene Wege. Für iPhone, iPad und Android.', izleDugme: 'Spiel ansehen',
